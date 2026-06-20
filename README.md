@@ -1,0 +1,2 @@
+# MC-PLUGIN
+PaperMC Plugin
